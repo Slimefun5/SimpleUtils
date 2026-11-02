@@ -1,7 +1,7 @@
 SIMPLE_ELEVATOR:
   description:
   - '&7Bergerak serta-merta antara lif yang bertindan.'
-  name: '&fLif Ringkas'
+  name: 'Lif Ringkas'
   type:
   - '&7&oBlok'
   usage:
@@ -9,7 +9,7 @@ SIMPLE_ELEVATOR:
 SIMPLE_SIEVE:
   description:
   - '&7Menapis kerikil menjadi serbuk dan bahan.'
-  name: '&6Penapis Ringkas'
+  name: 'Penapis Ringkas'
   type:
   - '&7&oMesin Multiblok'
   usage:
@@ -19,13 +19,13 @@ SIMPLE_WORKBENCH:
   description:
   - '&7Membuat resipi asli dan Slimefun sekali gus'
   - '&7daripada satu antara muka sahaja.'
-  name: '&6Meja Kerja Ringkas'
+  name: 'Meja Kerja Ringkas'
   type:
   - '&7&oMesin'
 SIMPLE_WRENCH:
   description:
   - '&7Menanggalkan nod kargo, kapasitor dan mesin dengan pantas.'
-  name: '&6Sepana Ringkas'
+  name: 'Sepana Ringkas'
   type:
   - '&7&oAlat'
   usage:

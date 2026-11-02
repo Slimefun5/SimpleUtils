@@ -1,7 +1,7 @@
 SIMPLE_ELEVATOR:
   description:
   - '&7فوراً بین آسانسورهای انباشته جابه‌جا می‌شود.'
-  name: '&fآسانسور ساده'
+  name: 'آسانسور ساده'
   type:
   - '&7&oبلوک'
   usage:
@@ -9,7 +9,7 @@ SIMPLE_ELEVATOR:
 SIMPLE_SIEVE:
   description:
   - '&7سنگ‌ریزه را به گردها و مواد الک می‌کند.'
-  name: '&6الک ساده'
+  name: 'الک ساده'
   type:
   - '&7&oماشین چندبلوکی'
   usage:
@@ -19,13 +19,13 @@ SIMPLE_WORKBENCH:
   description:
   - '&7هم دستورهای ساخت اصلی و هم Slimefun را می‌سازد'
   - '&7از یک رابط واحد.'
-  name: '&6میزکار ساده'
+  name: 'میزکار ساده'
   type:
   - '&7&oماشین'
 SIMPLE_WRENCH:
   description:
   - '&7به‌سرعت گره‌های بار، خازن‌ها و ماشین‌ها را پیاده می‌کند.'
-  name: '&6آچار ساده'
+  name: 'آچار ساده'
   type:
   - '&7&oابزار'
   usage:

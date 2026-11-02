@@ -1,7 +1,7 @@
 SIMPLE_ELEVATOR:
   description:
   - '&7Seketika berpindah antar lift yang bertumpuk.'
-  name: '&fLift Sederhana'
+  name: 'Lift Sederhana'
   type:
   - '&7&oBlok'
   usage:
@@ -9,7 +9,7 @@ SIMPLE_ELEVATOR:
 SIMPLE_SIEVE:
   description:
   - '&7Mengayak kerikil menjadi serbuk dan bahan.'
-  name: '&6Ayakan Sederhana'
+  name: 'Ayakan Sederhana'
   type:
   - '&7&oMesin Multiblock'
   usage:
@@ -19,13 +19,13 @@ SIMPLE_WORKBENCH:
   description:
   - '&7Membuat resep vanilla maupun Slimefun'
   - '&7dari satu antarmuka.'
-  name: '&6Meja Kerja Sederhana'
+  name: 'Meja Kerja Sederhana'
   type:
   - '&7&oMesin'
 SIMPLE_WRENCH:
   description:
   - '&7Dengan cepat membongkar simpul kargo, kapasitor dan mesin.'
-  name: '&6Kunci Pas Sederhana'
+  name: 'Kunci Pas Sederhana'
   type:
   - '&7&oAlat'
   usage:

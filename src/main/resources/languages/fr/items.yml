@@ -1,7 +1,7 @@
 SIMPLE_ELEVATOR:
   description:
   - '&7Voyage instantanément entre les ascenseurs empilés.'
-  name: '&fAscenseur simple'
+  name: 'Ascenseur simple'
   type:
   - '&7&oBloc'
   usage:
@@ -9,7 +9,7 @@ SIMPLE_ELEVATOR:
 SIMPLE_SIEVE:
   description:
   - '&7Tamise le gravier en poudres et matériaux.'
-  name: '&6Tamis simple'
+  name: 'Tamis simple'
   type:
   - '&7&oMachine multibloc'
   usage:
@@ -19,13 +19,13 @@ SIMPLE_WORKBENCH:
   description:
   - '&7Fabrique les recettes vanilla et Slimefun'
   - '&7depuis une seule interface.'
-  name: '&6Établi simple'
+  name: 'Établi simple'
   type:
   - '&7&oMachine'
 SIMPLE_WRENCH:
   description:
   - '&7Démonte rapidement les nœuds cargo, condensateurs et machines.'
-  name: '&6Clé à molette simple'
+  name: 'Clé à molette simple'
   type:
   - '&7&oOutil'
   usage:

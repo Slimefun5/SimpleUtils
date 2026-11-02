@@ -1,7 +1,7 @@
 SIMPLE_ELEVATOR:
   description:
   - '&7Reist onmiddellijk tussen gestapelde liften.'
-  name: '&fEenvoudige lift'
+  name: 'Eenvoudige lift'
   type:
   - '&7&oBlok'
   usage:
@@ -9,7 +9,7 @@ SIMPLE_ELEVATOR:
 SIMPLE_SIEVE:
   description:
   - '&7Zeeft grind tot poeders en materialen.'
-  name: '&6Eenvoudige zeef'
+  name: 'Eenvoudige zeef'
   type:
   - '&7&oMultiblokmachine'
   usage:
@@ -19,13 +19,13 @@ SIMPLE_WORKBENCH:
   description:
   - '&7Vervaardigt zowel vanilla- als Slimefun-recepten'
   - '&7vanuit één interface.'
-  name: '&6Eenvoudige werkbank'
+  name: 'Eenvoudige werkbank'
   type:
   - '&7&oMachine'
 SIMPLE_WRENCH:
   description:
   - '&7Demonteert snel vrachtknooppunten, condensatoren en machines.'
-  name: '&6Eenvoudige moersleutel'
+  name: 'Eenvoudige moersleutel'
   type:
   - '&7&oGereedschap'
   usage:

@@ -1,7 +1,7 @@
 SIMPLE_ELEVATOR:
   description:
   - '&7Trenutno putuje između složenih dizala.'
-  name: '&fJednostavno dizalo'
+  name: 'Jednostavno dizalo'
   type:
   - '&7&oBlok'
   usage:
@@ -9,7 +9,7 @@ SIMPLE_ELEVATOR:
 SIMPLE_SIEVE:
   description:
   - '&7Prosijava šljunak u prahove i materijale.'
-  name: '&6Jednostavno sito'
+  name: 'Jednostavno sito'
   type:
   - '&7&oVišeblokovni stroj'
   usage:
@@ -19,13 +19,13 @@ SIMPLE_WORKBENCH:
   description:
   - '&7Izrađuje i vanilla i Slimefun recepte'
   - '&7iz jednog sučelja.'
-  name: '&6Jednostavni radni stol'
+  name: 'Jednostavni radni stol'
   type:
   - '&7&oStroj'
 SIMPLE_WRENCH:
   description:
   - '&7Brzo rastavlja teretne čvorove, kondenzatore i strojeve.'
-  name: '&6Jednostavni ključ'
+  name: 'Jednostavni ključ'
   type:
   - '&7&oAlat'
   usage:

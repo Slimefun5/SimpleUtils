@@ -1,7 +1,7 @@
 SIMPLE_ELEVATOR:
   description:
   - '&7ينقلك فوريًا بين المصاعد المكدّسة.'
-  name: '&fمصعد بسيط'
+  name: 'مصعد بسيط'
   type:
   - '&7&oكتلة'
   usage:
@@ -9,7 +9,7 @@ SIMPLE_ELEVATOR:
 SIMPLE_SIEVE:
   description:
   - '&7يغربل الحصى إلى أغبرة ومواد.'
-  name: '&6غربال بسيط'
+  name: 'غربال بسيط'
   type:
   - '&7&oآلة بنية مركبة'
   usage:
@@ -19,13 +19,13 @@ SIMPLE_WORKBENCH:
   description:
   - '&7يصنع وصفات أصلية ووصفات Slimefun معًا'
   - '&7من واجهة واحدة.'
-  name: '&6طاولة عمل بسيطة'
+  name: 'طاولة عمل بسيطة'
   type:
   - '&7&oآلة'
 SIMPLE_WRENCH:
   description:
   - '&7يفكّك بسرعة عقد الشحن والمكثّفات والآلات.'
-  name: '&6مفتاح ربط بسيط'
+  name: 'مفتاح ربط بسيط'
   type:
   - '&7&oأداة'
   usage:

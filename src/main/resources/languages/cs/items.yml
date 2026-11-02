@@ -1,7 +1,7 @@
 SIMPLE_ELEVATOR:
   description:
   - '&7Okamžitě cestuje mezi výtahy nad sebou.'
-  name: '&fJednoduchý výtah'
+  name: 'Jednoduchý výtah'
   type:
   - '&7&oBlok'
   usage:
@@ -9,7 +9,7 @@ SIMPLE_ELEVATOR:
 SIMPLE_SIEVE:
   description:
   - '&7Prosívá štěrk na prachy a materiály.'
-  name: '&6Jednoduché síto'
+  name: 'Jednoduché síto'
   type:
   - '&7&oMultiblokový stroj'
   usage:
@@ -19,13 +19,13 @@ SIMPLE_WORKBENCH:
   description:
   - '&7Vyrábí vanilla i Slimefun recepty'
   - '&7z jediného rozhraní.'
-  name: '&6Jednoduchý pracovní stůl'
+  name: 'Jednoduchý pracovní stůl'
   type:
   - '&7&oStroj'
 SIMPLE_WRENCH:
   description:
   - '&7Rychle demontuje nákladní uzly, kondenzátory a stroje.'
-  name: '&6Jednoduchý klíč'
+  name: 'Jednoduchý klíč'
   type:
   - '&7&oNástroj'
   usage:

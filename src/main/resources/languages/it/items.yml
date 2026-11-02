@@ -1,7 +1,7 @@
 SIMPLE_ELEVATOR:
   description:
   - '&7Viaggia istantaneamente tra ascensori impilati.'
-  name: '&fAscensore Semplice'
+  name: 'Ascensore Semplice'
   type:
   - '&7&oBlocco'
   usage:
@@ -9,7 +9,7 @@ SIMPLE_ELEVATOR:
 SIMPLE_SIEVE:
   description:
   - '&7Setaccia la ghiaia in polveri e materiali.'
-  name: '&6Setaccio Semplice'
+  name: 'Setaccio Semplice'
   type:
   - '&7&oMacchina multiblocco'
   usage:
@@ -19,13 +19,13 @@ SIMPLE_WORKBENCH:
   description:
   - '&7Fabbrica ricette sia vanilla che Slimefun'
   - '&7da un''unica interfaccia.'
-  name: '&6Banco da Lavoro Semplice'
+  name: 'Banco da Lavoro Semplice'
   type:
   - '&7&oMacchina'
 SIMPLE_WRENCH:
   description:
   - '&7Smonta rapidamente nodi cargo, condensatori e macchine.'
-  name: '&6Chiave Inglese Semplice'
+  name: 'Chiave Inglese Semplice'
   type:
   - '&7&oStrumento'
   usage:

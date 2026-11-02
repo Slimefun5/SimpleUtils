@@ -1,7 +1,7 @@
 SIMPLE_ELEVATOR:
   description:
   - '&7Azonnal utazik az egymásra helyezett liftek között.'
-  name: '&fEgyszerű Lift'
+  name: 'Egyszerű Lift'
   type:
   - '&7&oBlokk'
   usage:
@@ -9,7 +9,7 @@ SIMPLE_ELEVATOR:
 SIMPLE_SIEVE:
   description:
   - '&7Porokká és anyagokká szitálja a kavicsot.'
-  name: '&6Egyszerű Szita'
+  name: 'Egyszerű Szita'
   type:
   - '&7&oMultiblock gép'
   usage:
@@ -19,13 +19,13 @@ SIMPLE_WORKBENCH:
   description:
   - '&7Vanilla és Slimefun recepteket is barkácsol'
   - '&7egyetlen felületről.'
-  name: '&6Egyszerű Munkaasztal'
+  name: 'Egyszerű Munkaasztal'
   type:
   - '&7&oGép'
 SIMPLE_WRENCH:
   description:
   - '&7Gyorsan szétszedi a tehercsomópontokat, kondenzátorokat és gépeket.'
-  name: '&6Egyszerű Csavarkulcs'
+  name: 'Egyszerű Csavarkulcs'
   type:
   - '&7&oEszköz'
   usage:

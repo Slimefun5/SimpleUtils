@@ -1,7 +1,7 @@
 SIMPLE_ELEVATOR:
   description:
   - '&7Akimirksniu perkelia tarp sukrautų liftų.'
-  name: '&fPaprastas liftas'
+  name: 'Paprastas liftas'
   type:
   - '&7&oBlokas'
   usage:
@@ -9,7 +9,7 @@ SIMPLE_ELEVATOR:
 SIMPLE_SIEVE:
   description:
   - '&7Sijoja žvyrą į dulkes ir medžiagas.'
-  name: '&6Paprastas sietas'
+  name: 'Paprastas sietas'
   type:
   - '&7&oDaugiablokė mašina'
   usage:
@@ -19,13 +19,13 @@ SIMPLE_WORKBENCH:
   description:
   - '&7Gamina ir standartinius, ir Slimefun receptus'
   - '&7iš vienos sąsajos.'
-  name: '&6Paprastas darbastalis'
+  name: 'Paprastas darbastalis'
   type:
   - '&7&oMašina'
 SIMPLE_WRENCH:
   description:
   - '&7Greitai išardo krovinių mazgus, kondensatorius ir mašinas.'
-  name: '&6Paprastas veržliaraktis'
+  name: 'Paprastas veržliaraktis'
   type:
   - '&7&oĮrankis'
   usage:

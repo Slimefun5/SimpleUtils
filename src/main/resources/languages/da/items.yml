@@ -1,7 +1,7 @@
 SIMPLE_ELEVATOR:
   description:
   - '&7Rejser øjeblikkeligt mellem stablede elevatorer.'
-  name: '&fSimpel elevator'
+  name: 'Simpel elevator'
   type:
   - '&7&oBlok'
   usage:
@@ -9,7 +9,7 @@ SIMPLE_ELEVATOR:
 SIMPLE_SIEVE:
   description:
   - '&7Sigter grus til støv og materialer.'
-  name: '&6Simpel si'
+  name: 'Simpel si'
   type:
   - '&7&oMultiblokmaskine'
   usage:
@@ -19,13 +19,13 @@ SIMPLE_WORKBENCH:
   description:
   - '&7Fremstiller både vanilla- og Slimefun-opskrifter'
   - '&7fra én enkelt grænseflade.'
-  name: '&6Simpel arbejdsbænk'
+  name: 'Simpel arbejdsbænk'
   type:
   - '&7&oMaskine'
 SIMPLE_WRENCH:
   description:
   - '&7Adskiller hurtigt fragtnoder, kondensatorer og maskiner.'
-  name: '&6Simpel skruenøgle'
+  name: 'Simpel skruenøgle'
   type:
   - '&7&oVærktøj'
   usage:

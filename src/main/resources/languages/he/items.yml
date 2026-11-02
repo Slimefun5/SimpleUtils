@@ -1,7 +1,7 @@
 SIMPLE_ELEVATOR:
   description:
   - '&7נוסעת מיידית בין מעליות מוערמות.'
-  name: '&fמעלית פשוטה'
+  name: 'מעלית פשוטה'
   type:
   - '&7&oבלוק'
   usage:
@@ -9,7 +9,7 @@ SIMPLE_ELEVATOR:
 SIMPLE_SIEVE:
   description:
   - '&7מנפה חצץ לאבקות וחומרים.'
-  name: '&6נפה פשוטה'
+  name: 'נפה פשוטה'
   type:
   - '&7&oמכונת רב בלוק'
   usage:
@@ -19,13 +19,13 @@ SIMPLE_WORKBENCH:
   description:
   - '&7יוצר מתכונים מקוריים ומתכוני Slimefun'
   - '&7מממשק אחד.'
-  name: '&6שולחן עבודה פשוט'
+  name: 'שולחן עבודה פשוט'
   type:
   - '&7&oמכונה'
 SIMPLE_WRENCH:
   description:
   - '&7מפרק במהירות צמתי מטען, קבלים ומכונות.'
-  name: '&6מפתח ברגים פשוט'
+  name: 'מפתח ברגים פשוט'
   type:
   - '&7&oכלי'
   usage:

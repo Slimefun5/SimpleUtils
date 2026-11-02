@@ -1,7 +1,7 @@
 SIMPLE_ELEVATOR:
   description:
   - '&7Viaja instantaneamente entre elevadores empilhados.'
-  name: '&fElevador Simples'
+  name: 'Elevador Simples'
   type:
   - '&7&oBloco'
   usage:
@@ -9,7 +9,7 @@ SIMPLE_ELEVATOR:
 SIMPLE_SIEVE:
   description:
   - '&7Peneira cascalho em pós e materiais.'
-  name: '&6Peneira Simples'
+  name: 'Peneira Simples'
   type:
   - '&7&oMáquina multibloco'
   usage:
@@ -19,13 +19,13 @@ SIMPLE_WORKBENCH:
   description:
   - '&7Fabrica receitas do vanilla e do Slimefun'
   - '&7em uma única interface.'
-  name: '&6Bancada Simples'
+  name: 'Bancada Simples'
   type:
   - '&7&oMáquina'
 SIMPLE_WRENCH:
   description:
   - '&7Desmonta rapidamente nós de carga, capacitores e máquinas.'
-  name: '&6Chave Inglesa Simples'
+  name: 'Chave Inglesa Simples'
   type:
   - '&7&oFerramenta'
   usage:

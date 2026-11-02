@@ -2,7 +2,7 @@
 # Composed by LoreComposer in order: Type -> Description -> Stats -> Usage.
 
 SIMPLE_WRENCH:
-  name: "&6Simple Wrench"
+  name: 'Simple Wrench'
   type:
     - "&7&oTool"
   description:
@@ -11,7 +11,7 @@ SIMPLE_WRENCH:
     - "&eRight Click a Slimefun block to dismantle it."
 
 SIMPLE_SIEVE:
-  name: "&6Simple Sieve"
+  name: 'Simple Sieve'
   type:
     - "&7&oMultiblock Machine"
   description:
@@ -21,7 +21,7 @@ SIMPLE_SIEVE:
     - "&7gravel to sift it for a random drop."
 
 SIMPLE_ELEVATOR:
-  name: "&fSimple Elevator"
+  name: 'Simple Elevator'
   type:
     - "&7&oBlock"
   description:
@@ -30,7 +30,7 @@ SIMPLE_ELEVATOR:
     - "&7Jump to go up, crouch to go down."
 
 SIMPLE_WORKBENCH:
-  name: "&6Simple Workbench"
+  name: 'Simple Workbench'
   type:
     - "&7&oMachine"
   description:
