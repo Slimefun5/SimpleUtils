@@ -14,6 +14,7 @@ import org.bukkit.block.Block;
 import org.bukkit.block.BlockFace;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.Inventory;
+import org.bukkit.inventory.EquipmentSlot;
 import org.bukkit.inventory.ItemStack;
 
 import io.github.mooy1.infinitylib.common.Scheduler;
@@ -28,9 +29,9 @@ import io.github.thebusybiscuit.slimefun5.implementation.SlimefunItems;
 import io.github.thebusybiscuit.slimefun5.implementation.items.blocks.OutputChest;
 import io.github.thebusybiscuit.slimefun5.libraries.dough.collections.RandomizedSet;
 import io.github.thebusybiscuit.slimefun5.libraries.dough.items.CustomItemStack;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
 import io.github.thebusybiscuit.slimefun5.libraries.xseries.XMaterial;
 import io.github.thebusybiscuit.slimefun5.utils.compatibility.HandCompat;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 
 public final class Sieve extends MultiBlockMachine {
 
@@ -81,7 +82,7 @@ public final class Sieve extends MultiBlockMachine {
         ItemStack item = this.recipes.getRandom();
 
         if (p.getGameMode() != GameMode.CREATIVE) {
-            ItemUtils.consumeItem(input, 1, false);
+            InventoryCompat.consumeHeldItem(p, EquipmentSlot.HAND, 1, false);
         }
 
         if (item.getType() == MaterialCompat.safe(XMaterial.AIR)) {
