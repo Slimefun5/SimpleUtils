@@ -1,11 +1,7 @@
 package io.github.mooy1.simpleutils.implementation.blocks;
 
-import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.List;
 import java.util.Optional;
-
-import javax.annotation.Nonnull;
 
 import org.bukkit.ChatColor;
 import org.bukkit.GameMode;
@@ -37,7 +33,6 @@ public final class Sieve extends MultiBlockMachine {
 
     private final float itemChance = (float) SimpleUtils.config().getDouble("sieve-item-chance", 0, 100);
     private final RandomizedSet<ItemStack> recipes = new RandomizedSet<>();
-    private final List<ItemStack> display = new ArrayList<>();
 
     public Sieve(ItemGroup category, SlimefunItemStack item, ItemStack[] recipe, BlockFace face) {
         super(category, item, recipe, face);
@@ -62,12 +57,6 @@ public final class Sieve extends MultiBlockMachine {
         this.recipes.add(item, finalChance);
         this.displayRecipes.add(new ItemStack(MaterialCompat.safe(XMaterial.GRAVEL)));
         this.displayRecipes.add(CustomItemStack.create(item, itemMeta -> itemMeta.setLore(Arrays.asList("", "&6Chance: " + finalChance))));
-    }
-
-    @Nonnull
-    @Override
-    public List<ItemStack> getDisplayRecipes() {
-        return this.display;
     }
 
     @Override
